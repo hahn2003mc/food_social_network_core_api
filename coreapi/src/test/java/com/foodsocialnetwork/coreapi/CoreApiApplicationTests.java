@@ -1,4 +1,4 @@
-package com.foodsocialnetwork.core_api;
+package com.foodsocialnetwork.coreapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
