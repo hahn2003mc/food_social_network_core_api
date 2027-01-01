@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "transactionTime": "2027-01-01T16:22:17.890-05:00",
+    "producerName": "test_frontend_service"
+  },
+  "postInfo": {
+    "postId": 78923407,
+    "userId": 1434,
+    "username": "mhahn03",
+    "dishName": "Beef Birria Tacos",
+    "imageURL": "https://test-location.com",
+    "description": "Spicy beef birria tacos are one of the best ways to cook restaurant-quality food on a budget!",
+    "createdAt": "2026-08-09T17:31:29.402-04:00",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 360,
+    "cost": 25.65,
+    "servesCount": 6,
+    "ingredients": [
+      "Chuck roast (2lb)",
+      "Ancho chiles",
+      "Tortillas",
+      "Quesillo",
+      "Cumin",
+      "Oregano",
+      "Cloves",
+      "Cinnamon",
+      "White onion",
+      "Cilantro",
+      "Lime"
+    ],
+    "likes": 336,
+    "shares": 25,
+    "averageRating": 4.5,
+    "cuisineType": "Mexican"
+  }
+}
